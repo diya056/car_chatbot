@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Luxury Car Chatbot</title>
+    <style>
+        body { background: #111; color: #eee; font-family: Arial; text-align: center; padding: 30px; }
+        .container { background: #222; padding: 20px; border-radius: 12px; max-width: 600px; margin: auto; }
+        input, button { padding: 10px; margin: 10px 0; border-radius: 8px; border: none; }
+        button { background: #0f0; color: black; font-weight: bold; cursor: pointer; }
+        .chat { margin-top: 20px; padding: 15px; background: #333; border-radius: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 Luxury Car Chatbot</h1>
+        <form method="POST">
+            <input type="text" name="message" placeholder="Ask about a car..." required>
+            <button type="submit">Ask</button>
+        </form>
+        
+        <!-- Placeholders for chatbot response -->
+        {% if user_msg %}
+            <div class="chat">
+                <p><b>You:</b> {{user_msg}}</p>
+                <p><b>Bot:</b> {{bot_response}}</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
